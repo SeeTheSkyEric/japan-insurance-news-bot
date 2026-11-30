@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://www.google.com/search?q=%E3%82%B3%E3%83%9E%E3%83%84%E7%B3%BB%E4%BF%9D%E9%99%BA%E4%BB%A3%E7%90%86%E5%BA%97%E8%B2%B7%E5%8F%8E%20%E8%B1%8A%E9%80%9A%E7%B3%BB%20%E8%A6%8F%E5%88%B6%E5%BC%B7%E5%8C%96%E3%81%A7M%26A%E4%BF%83%E9%80%B2",
-    "https://prtimes.jp/main/html/rd/p/000000139.000136132.html",
-    "https://aismiley.co.jp/ai_news/finatext-sumitomolife-irrc/",
-    "https://dcross.impress.co.jp/docs/usecase/004870.html",
-    "https://www.dreamnews.jp/press/0000364592",
-    "https://www.nishinippon.co.jp/item/1547033/",
-    "https://kn.itmedia.co.jp/kn/article/2610/09/2000002145/",
     "https://prtimes.jp/main/html/rd/p/000000025.000129778.html",
     "https://prtimes.jp/main/html/rd/p/000001069.000001256.html",
     "https://www.nikkei.com/article/DGXZQOUB074B80X01C26A0000000/",
@@ -199,16 +192,16 @@
     "https://www.asahi.com/articles/ASVCV40ZPVCVULFA003M.html",
     "https://www.asahi.com/articles/ASVCV33J7VCVULFA02LM.html",
     "https://news.yahoo.co.jp/articles/c9094dccb7777ab3e27dcf5f41dabc80bd70b93d",
-    "https://www.nikkei.com/article/DGXZQOUB241QK0U6A121C2000000/"
+    "https://www.nikkei.com/article/DGXZQOUB241QK0U6A121C2000000/",
+    "https://www.nikkei.com/article/DGXZQOUA277IL0X21C26A1000000/",
+    "https://prtimes.jp/main/html/rd/p/000000026.000058426.html",
+    "https://news.yahoo.co.jp/articles/f9af6c645ec49d7365faa0747f083a8b809a7492?page=2",
+    "https://news.yahoo.co.jp/articles/8746b7c468ccfb41427e306065de803572caf985",
+    "https://prtimes.jp/main/html/rd/p/000000258.000069919.html",
+    "https://atmarkit.itmedia.co.jp/ait/articles/2611/25/news015.html",
+    "https://agora-web.jp/archives/261127011642.html"
   ],
   "titles": [
-    "コマツ系保険代理店買収 豊通系 規制強化でM&A促進",
-    "＜東京都 大田区＞「保険見直し本舗 グランデュオ蒲田店」が2026年10月9日 金曜日オープン",
-    "Finatext・住友生命・アイリックコーポレーション、乗合保険代理店向けデジタル支援ソリューションを共同開発を開始",
-    "第一生命、営業担当者約3万5000人に提案を助言する生成AIアプリを展開",
-    "日本インシュアテック市場：AIを活用した引受審査、保険金請求の自動化、保険デジタル化がテクノロジー事業者に新たな機会を創出",
-    "プルデンシャル生命保険、不正は52億円に 社員ら157人を処分 発表調査報告書も公表、「顧客軽視し詐取多発」",
-    "損保ジャパン､2万人の「Gemini活用」どう管理？ 推進者が語る「リスク回避」の仕組み",
     "「LINE」から保険に加入できる「Yahoo!ほけん」の「インフルエンザお見舞い金」の開発を支援",
     "“ヒト×保険×テクノロジー” 生命保険の現状把握分析システム 『AS SYSTEM(エーエス システム)』を北日本銀行が利用開始",
     "金融庁、プルデンシャル生命に業務停止命令 金銭詐取問題で3カ月",
@@ -401,6 +394,13 @@
     "ソニー生命、契約情報から顧客を営業社員にスカウトリスト 今月停止",
     "サイバー保険の加入急増 「億単位」リスクも、中小で普及進まぬ事情",
     "国債の価格下落でも生保は減損不要に…背筋が寒くなるほどの会計基準「改悪」の狙いはただ1つ（ニューズウィーク日本版）",
-    "伸びる企業向け「新種保険」、サイバー攻撃対策や会社役員賠償責任が2割に 損害保険の収益源に変化"
+    "伸びる企業向け「新種保険」、サイバー攻撃対策や会社役員賠償責任が2割に 損害保険の収益源に変化",
+    "かんぽ生命、年金支払い増加見据え3兆円の再保険 仏大手と",
+    "【NISA時代のFP相談トレンド調査／全国20～50代男女310名】「保険だけ」はもう古い？ お金の相談経験者の8割超が「保険＋資産形成」の相談に関心。FP相談者の96.0%は保険以外のテーマも相談",
+    "【生命保険料控除】新特例で「子ども1人」でも“夫婦2人とも申請”可能!?「年収216万円・生命保険料14万円」の妻でも“申請する意味”はあるのか…適用で「所得税ゼロ円」に？ 改正内容を確認",
+    "働く人や企業の悩み専門家に「社会保険労務士の無料相談会」長崎市で開催《長崎》",
+    "AI活用の全社推進を加速。ライフネット生命、全部門を対象とした実践型研修「AIハッカソン」を4ヶ月にわたり実施",
+    "損保ジャパンはなぜ「脱COBOL」も「脱アセンブラ」もしなかった？ Azureへの脱メインフレームの裏側",
+    "AI企業の「倒産保険」が売れている：CDSスプレッド急拡大が示す債務リスク"
   ]
 }
