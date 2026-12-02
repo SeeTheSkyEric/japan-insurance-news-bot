@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.google.com/search?q=%E7%94%9F%E4%BF%9D%E5%B9%B9%E9%83%A8%E3%80%8C%E6%9C%80%E3%82%82%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA%E3%80%8D%E9%87%91%E8%9E%8D%E5%BA%81%E3%81%8C%E3%82%B8%E3%83%96%E3%83%A9%E3%83%AB%E3%82%BF%E3%81%AB%E3%82%82%E5%81%9C%E6%AD%A2%E5%91%BD%E4%BB%A4%E3%81%AE%E8%83%8C%E6%99%AF",
-    "https://www.asahi.com/articles/ASVB83W4HVB8ULFA02VM.html",
-    "https://news.infoseek.co.jp/article/toyokeizai_20261009_960810/",
-    "https://www.google.com/search?q=%E3%82%A8%E3%83%BC%E3%82%B6%E3%82%A4%E3%80%81%E4%B8%89%E4%BA%95%E4%BD%8F%E5%8F%8B%E6%B5%B7%E4%B8%8A%E3%81%82%E3%81%84%E3%81%8A%E3%81%84%E7%94%9F%E5%91%BD%E3%81%A8%E4%BB%8B%E8%AD%B7%E3%83%BB%E8%AA%8D%E7%9F%A5%E7%97%87%E3%81%B8%E3%81%AE%E5%82%99%E3%81%88%E3%82%92%E5%BA%83%E3%81%92%E3%82%8B%E7%94%9F%E5%91%BD%E4%BF%9D%E9%99%BA%E5%8B%9F%E9%9B%86%E4%BA%BA%E6%95%99%E8%82%B2%E3%81%A7%E5%8D%94%E6%A5%AD",
-    "https://weekly-economist.mainichi.jp/articles/20261005/se1/00m/020/001000d",
-    "https://prtimes.jp/main/html/rd/p/000000191.000028337.html",
     "https://thebridge.jp/2026/10/the-phage-raises-570-million-yen-in-series-a-first-round-for-glucose-foundation-model",
     "https://www.nikkinonline.com/article/430235",
     "https://toyokeizai.net/articles/-/960961?display=b",
@@ -199,15 +193,15 @@
     "https://www.nikkei.com/article/DGXZQOUF308710Q6A131C2000000/",
     "https://www.unite.ai/ja/applied-systems-acquires-tailwind-for-ai-insurance-document-automation/",
     "合同会社ロケットボーイズ",
-    "https://www.korit.jp/news/pet/platum-petnow-leona-pet-plan-261201/"
+    "https://www.korit.jp/news/pet/platum-petnow-leona-pet-plan-261201/",
+    "https://toyokeizai.net/articles/-/965851?display=b",
+    "https://chemicaldaily.com/archives/886898",
+    "http://www.excite.co.jp/news/article/Prtimes_2026-12-02-13379-92/",
+    "https://finance.biggo.jp/news/3c9b37b9-9d23-45db-9f51-a40236c1c823",
+    "Newscast.jp",
+    "https://www.nikkinonline.com/article/444501"
   ],
   "titles": [
-    "生保幹部「最もサプライズ」金融庁がジブラルタにも停止命令の背景",
-    "岩手銀や四国銀、損保ジャパンでも情報漏洩か 関係先に不正アクセス",
-    "プルデンシャル生命､ジブラルタ生命保険に金融庁が一部業務停止命令､保険募集管理体制などに重大な欠陥",
-    "エーザイ、三井住友海上あいおい生命と介護・認知症への備えを広げる生命保険募集人教育で協業",
-    "毎日新聞「経済プレミア」より：更新ラッシュ到来「値上げ続く火災保険」水災補償の考え方 渡辺精一",
-    "hokanと三井物産インシュアランス、AI電話一次受付システム構築に向けた共同実証実験を開始",
     "食後の血糖変動をAIで予測するザ・ファージ、5.7億円を調達——東京海上と資本業務提携",
     "金融庁、プルデンシャル生命に一部業務停止命令 不適切な保険募集4000件も認定",
     "＜衝撃＞ジブラルタ生命に初の｢検査なしの業務停止命令｣､金融庁が鉄鎚を下した顧客軽視の経営実態",
@@ -401,6 +395,12 @@
     "エア・ウォーター、保険代理店事業から撤退",
     "Applied Systems、AIによる保険書類の自動処理を目的にTailwindを買収",
     "あいおいニッセイ同和損保、サイバー攻撃で保険募集人の個人情報漏洩",
-    "鼻紋で犬の「本人確認」、Petnowがエジプトのペットインシュアテック企業に識別技術を供給"
+    "鼻紋で犬の「本人確認」、Petnowがエジプトのペットインシュアテック企業に識別技術を供給",
+    "金融庁 堀本資産運用･保険監督局長を直撃 ｢規制による顧客保護だけでは､保険業界の信頼は高まらない｣",
+    "エア・ウォーター、グループの保険代理店事業を譲渡",
+    "LCL、「バス比較なび」において旅行保険代理店事業を開始",
+    "韓国、AIで規制対応コスト削減へ…保険契約法の分離立法も推進",
+    "日本のサイバー保険市場 将来展望 2034",
+    "第一生命、変額保険を復活 28年ぶり、NISA意識で"
   ]
 }
