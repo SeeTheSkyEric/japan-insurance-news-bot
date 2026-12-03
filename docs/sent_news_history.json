@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://thebridge.jp/2026/10/the-phage-raises-570-million-yen-in-series-a-first-round-for-glucose-foundation-model",
-    "https://www.nikkinonline.com/article/430235",
-    "https://toyokeizai.net/articles/-/960961?display=b",
-    "https://www.nikkei.com/article/DGXZQOUB131MW0T11C26A0000000/",
-    "https://www.sankei.com/article/20261009-VF4U6Y4NRFMMDLVSUYZU4G5W2U/",
-    "https://news.yahoo.co.jp/articles/074dcd069c83c3460564c4747a1872534234c5f5",
     "https://finance.biggo.jp/news/b8b626e1-d45f-4452-a003-c10bed576fd1",
     "https://news.nicovideo.jp/watch/nw19873739?news_ref=watch_20_nw19223133",
     "https://diamond.jp/articles/-/401058",
@@ -199,15 +193,15 @@
     "http://www.excite.co.jp/news/article/Prtimes_2026-12-02-13379-92/",
     "https://finance.biggo.jp/news/3c9b37b9-9d23-45db-9f51-a40236c1c823",
     "Newscast.jp",
-    "https://www.nikkinonline.com/article/444501"
+    "https://www.nikkinonline.com/article/444501",
+    "https://www.nikkei.com/article/DGXZQOUB27AFB0X21C26A1000000/",
+    "https://article.auone.jp/1fd6ba49-28a9-4cf5-a60b-158de744dd11",
+    "https://finance.biggo.jp/news/80cf8dae-cefc-458a-97b5-2fd246ecd30e",
+    "https://jbpress.ismedia.jp/articles/-/98101",
+    "https://finance.biggo.jp/news/ee2507d3-3c41-4b31-911c-27ef45dd663c",
+    "https://finance.biggo.jp/news/0317bec8-a52e-4037-9b4c-8ee3f50dcb16"
   ],
   "titles": [
-    "食後の血糖変動をAIで予測するザ・ファージ、5.7億円を調達——東京海上と資本業務提携",
-    "金融庁、プルデンシャル生命に一部業務停止命令 不適切な保険募集4000件も認定",
-    "＜衝撃＞ジブラルタ生命に初の｢検査なしの業務停止命令｣､金融庁が鉄鎚を下した顧客軽視の経営実態",
-    "金融庁と国交省、損保協に代理店評価制度の運用点検要請",
-    "激震の保険業界…不正拡大防げぬ「育成庁」の綻び 監督機能強化が急務の金融庁",
-    "【2026年最新／20〜40代女性303名調査】保険は「見直した回数」で満足度が変わる（株式会社ほけんのぜんぶ）",
     "TmaxSoft、日本の損保ジャパンでメインフレームのクラウド移行を完了",
     "ランサムウェア被害の約6割は中小企業。那由他保険テクノロジーズ、サイバーセキュリティ保険の専用サイトを公開",
     "生保で広がる「資産集約型再保険」、バミューダ籍の再保険会社に巨額の国内生保マネーが流入する真の理由とは？《再配信》",
@@ -401,6 +395,12 @@
     "LCL、「バス比較なび」において旅行保険代理店事業を開始",
     "韓国、AIで規制対応コスト削減へ…保険契約法の分離立法も推進",
     "日本のサイバー保険市場 将来展望 2034",
-    "第一生命、変額保険を復活 28年ぶり、NISA意識で"
+    "第一生命、変額保険を復活 28年ぶり、NISA意識で",
+    "事業会社の保険参入、リスク管理者設置求める 保険業法改正で金融庁",
+    "大分市の保険代理店内に「まちのひみつ基地」開設 小4～6年対象「安全に放課後を過ごせる場を」【大分県】",
+    "韓国、YouTubeの保険相談連絡先も「広告」認定…金融当局が代理店・設計士に初の制裁",
+    "活用を前提としデータ保護に全力、日本生命・増山常務に聞く保険会社のAI推進とリスク管理の両立",
+    "台湾・新光人壽の電子保険証券システムに海外IPから「撞庫」攻撃、500人超の契約者に被害 台湾金融監督委員会が8日までの報告書提出を命令",
+    "香港で少なくとも7社の保険会社がハッカー攻撃を受ける 4監督機関が共同で標的型詐欺への警戒を呼びかけ"
   ]
 }
