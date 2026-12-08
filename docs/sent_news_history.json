@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://diamond.jp/articles/-/401211",
-    "https://toyokeizai.net/articles/-/961300?display=b",
-    "https://toyokeizai.net/articles/-/961307",
-    "https://www.bloomberg.com/jp/news/articles/2026-10-15/TMWCC3T96OSH00",
-    "https://www.nikkei.com/article/DGXZQOUB1906T0Z11C26A0000000/",
-    "https://www.nikkei.com/article/DGXZQOUB160O40W6A011C2000000/",
     "https://autobi-r.net/news/%E3%80%90%E7%89%B9%E5%A0%B1%E3%80%91%E4%BA%8C%E8%BC%AA%E8%B2%A9%E5%A3%B2%E5%BA%97%E3%81%AA%E3%81%A9%E8%87%AA%E8%B3%A0%E8%B2%AC%E4%BF%9D%E3%80%81%E5%8F%96%E6%89%B1%E3%81%84%E7%B6%99%E7%B6%9A%E3%81%B8/",
     "https://www.nikkei.com/article/DGXZQOUB015ZK0R00C26A9000000/",
     "https://www.google.com/search?q=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E5%9E%8B%E4%BF%9D%E9%99%BA%E5%B8%82%E5%A0%B4%E3%80%812035%E5%B9%B4%E3%81%AB2%E5%85%86704%E5%84%843%2C000%E4%B8%87%E7%B1%B3%E3%83%89%E3%83%AB%E3%81%B8%E6%8B%A1%E5%A4%A7%E3%80%81CAGR%2030.49%EF%BC%85%E3%80%81EC%E3%83%BB%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%B1%BA%E6%B8%88%E3%81%B8%E3%81%AE%E4%BF%9D%E9%99%BA%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%81%8C%E6%88%90%E9%95%B7%E3%82%92%E5%8A%A0%E9%80%9F",
@@ -199,15 +193,15 @@
     "https://www.yomiuri.co.jp/economy/20261206-GYT1T00162/",
     "https://www.ehime-np.co.jp/article/prtimes_story6649",
     "http://enterprisezine.jp/news/detail/25665",
-    "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120300001/"
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120300001/",
+    "https://rocket-boys.co.jp/security-measures-lab/sompo-japan-scala-i-entry-data-breach-20261207/",
+    "https://www.nikkei.com/article/DGXZQOUB04C9C0U6A201C2000000/",
+    "https://www.sakuranbo.co.jp/news/2026/12/07/2026120700000005.html",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120400002/",
+    "https://www.securities.io/ja/cognizant-closes-illumifin-deal-to-expand-ai-in-insurance-operations/",
+    "https://www.remio.ai/ja/post/kff-ai-coverage-review-examines-human-oversight-ja"
   ],
   "titles": [
-    "業務停止命令を受けたプルデンシャル生命の「異様な企業文化」とは？検査なしのグループ企業ジブラルタまで処分した「金融庁の強烈メッセージ」",
-    "〈独自〉大阪の保険乗り合い代理店に金融庁が立ち入り検査､昨秋に続いて2社目で厳しさ増す代理店への監視の目",
-    "〈独自〉金融庁が保険代理店ユニバーサルライフに立ち入り検査､保険業法が禁止する販売業務の再委託と社保潜脱の疑い",
-    "MS&ADがマレーシア損保買収を検討､時価総額2000億円規模－関係者",
-    "第一ライフ、豪州保険会社に買収提案 取得額7000億円規模",
-    "金融庁、保険代理店のユニバーサルライフに立ち入り検査 社保逃れか",
     "【特報】二輪販売店など自賠責保、取扱い継続へ 国交省・金融庁、損害保険協会に対話要請",
     "MS&AD、政府の国産AI計画に参加 保険×異業種データで新商品開発",
     "組み込み型保険市場、2035年に2兆704億3,000万米ドルへ拡大、CAGR 30.49％、EC・デジタル決済への保険組み込みが成長を加速",
@@ -401,6 +395,12 @@
     "保険子会社 国内で容易に 設立 最低資本金下げ…金融庁報告書案",
     "AIに教えたのは、正解ではなく「判断のしかた」。現場とつくった保険金査定AIエージェント",
     "第一ネオ生命保険、コンタクトセンター基盤を刷新 コスト・業務負荷の抑制や障害発生時の対応迅速化で効果",
-    "日本生命、830億円かけた営業DXの全貌 現場巻き込み4.5万人の働き方刷新"
+    "日本生命、830億円かけた営業DXの全貌 現場巻き込み4.5万人の働き方刷新",
+    "損保ジャパン、委託先「i-entry」へのサイバー攻撃で個人情報漏洩の恐れ 社員や退職者の情報も対象、10月の「i-ask」に続く被害",
+    "経営者保険「節税」問題が浮上 メットライフとチューリッヒが対策",
+    "住友生命保険元職員の女（54）を起訴...「5年後に増える」顧客から現金約170万円だまし取る 山形",
+    "日本生命がAIで営業パワーアップ データ分析し「売り時」も提案、脱属人化",
+    "Cognizant、Illumifin買収を完了 保険業務におけるAI活用を拡大",
+    "KFF、保険業務のAI活用を検証 人による監督の重要性に焦点"
   ]
 }
