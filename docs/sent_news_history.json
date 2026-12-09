@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://autobi-r.net/news/%E3%80%90%E7%89%B9%E5%A0%B1%E3%80%91%E4%BA%8C%E8%BC%AA%E8%B2%A9%E5%A3%B2%E5%BA%97%E3%81%AA%E3%81%A9%E8%87%AA%E8%B3%A0%E8%B2%AC%E4%BF%9D%E3%80%81%E5%8F%96%E6%89%B1%E3%81%84%E7%B6%99%E7%B6%9A%E3%81%B8/",
-    "https://www.nikkei.com/article/DGXZQOUB015ZK0R00C26A9000000/",
-    "https://www.google.com/search?q=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E5%9E%8B%E4%BF%9D%E9%99%BA%E5%B8%82%E5%A0%B4%E3%80%812035%E5%B9%B4%E3%81%AB2%E5%85%86704%E5%84%843%2C000%E4%B8%87%E7%B1%B3%E3%83%89%E3%83%AB%E3%81%B8%E6%8B%A1%E5%A4%A7%E3%80%81CAGR%2030.49%EF%BC%85%E3%80%81EC%E3%83%BB%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%B1%BA%E6%B8%88%E3%81%B8%E3%81%AE%E4%BF%9D%E9%99%BA%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%81%8C%E6%88%90%E9%95%B7%E3%82%92%E5%8A%A0%E9%80%9F",
-    "https://www.asahi.com/articles/ASVBK220BVBKULFA006M.html",
-    "https://diamond.jp/articles/-/401387",
-    "https://news.infoseek.co.jp/article/prtimes_000000295_000052686/",
-    "https://prtimes.jp/main/html/rd/p/000000145.000042390.html",
     "https://www.asahi.com/articles/DA3S16570199.html",
     "https://c-eye.co.jp/review-dt/120795",
     "https://news.yahoo.co.jp/articles/33d2f370d2e2d8d62183485013631d4ab6168863",
@@ -199,16 +192,16 @@
     "https://www.sakuranbo.co.jp/news/2026/12/07/2026120700000005.html",
     "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120400002/",
     "https://www.securities.io/ja/cognizant-closes-illumifin-deal-to-expand-ai-in-insurance-operations/",
-    "https://www.remio.ai/ja/post/kff-ai-coverage-review-examines-human-oversight-ja"
+    "https://www.remio.ai/ja/post/kff-ai-coverage-review-examines-human-oversight-ja",
+    "https://www.asahi.com/articles/ASVD91JGCVD9ULFA004M.html",
+    "https://www.nikkinonline.com/article/446197",
+    "https://www.nikkinonline.com/article/444739",
+    "https://news.web.nhk/newsweb/na/nd-20261208de88680",
+    "https://news.yahoo.co.jp/articles/825593b96ce519e385c1a7ee54e6585f1826869a",
+    "https://pando.life/article/4882075",
+    "https://corporate.yamap.co.jp/news/g5EuTPFV"
   ],
   "titles": [
-    "【特報】二輪販売店など自賠責保、取扱い継続へ 国交省・金融庁、損害保険協会に対話要請",
-    "MS&AD、政府の国産AI計画に参加 保険×異業種データで新商品開発",
-    "組み込み型保険市場、2035年に2兆704億3,000万米ドルへ拡大、CAGR 30.49％、EC・デジタル決済への保険組み込みが成長を加速",
-    "ソニー生命、社員約50人の営業活動を停止 金銭不祥事の疑い浮上",
-    "乗り合い保険代理店の比較推奨販売「ハ方式」はなぜ廃止されたのか？30年の保険業法史と金融庁の“布石”から読み解く大転換",
-    "「マネーキャリア」を運営するWizleapが、10月28日（水）・30日（金）に生保乗合代理店向け無料オンラインセミナー「ロ方式、現場でどう回す？」を開催｜Infoseekニュース",
-    "旅行予約サービス「ena（イーナ）」でチューリッヒの旅行傷害保険・キャンセル保険を販売開始",
     "車の事故防止へ、動く損保各社 酒気検出で始動ロック、装置販売",
     "東京海上日動4本立て債：新本店の「木」が呼んだ2000億円 - https://c-eye.co.jp/",
     "【独自】金融庁がソニーFGに立ち入り検査を検討、中核のソニー生命で相次ぐ金銭不祥事を受け（東洋経済オンライン）",
@@ -401,6 +394,13 @@
     "住友生命保険元職員の女（54）を起訴...「5年後に増える」顧客から現金約170万円だまし取る 山形",
     "日本生命がAIで営業パワーアップ データ分析し「売り時」も提案、脱属人化",
     "Cognizant、Illumifin買収を完了 保険業務におけるAI活用を拡大",
-    "KFF、保険業務のAI活用を検証 人による監督の重要性に焦点"
+    "KFF、保険業務のAI活用を検証 人による監督の重要性に焦点",
+    "生保の破綻に備えた契約者保護機構、政府補助を恒久化へ 財源も拡充",
+    "金融庁、大規模保険代理店と初の意見交換会 顧客本位徹底求める",
+    "企業向けに介護相談窓口 三井住友海上とケアラー対策／あかり保証",
+    "富国生命 学資保険などの預かり金残高の漏えいも明らかに",
+    "健康保険組合の予防医療にＡＩ活用、厚労省がシステム構築へ…健康巡る情報を学習させ取り組みを提案",
+    "日本のインシュアテック市場の成長要因",
+    "アプリひとつで「安心・安全」が完結。YAMAPプレミアムに追加負担なしで遭難捜索費用を自動付帯"
   ]
 }
