@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.asahi.com/articles/DA3S16570199.html",
-    "https://c-eye.co.jp/review-dt/120795",
-    "https://news.yahoo.co.jp/articles/33d2f370d2e2d8d62183485013631d4ab6168863",
-    "https://www.google.com/search?q=%E4%BF%9D%E9%99%BA%E4%BB%A3%E7%90%86%E5%BA%97%E5%90%91%E3%81%91%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%20hokan%E5%87%BA%E7%B4%8D%E3%80%81%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E3%82%88%E3%82%8B%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E6%94%BB%E6%92%83%E3%81%A7%E4%BF%9D%E9%99%BA%E4%BB%A3%E7%90%86%E5%BA%972%E7%A4%BE%E3%81%AE%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%82%92%E7%A2%BA%E8%AA%8D",
-    "https://digitalpr.jp/r/146309",
-    "https://prtimes.jp/main/html/rd/p/000000001.000193066.html",
     "https://jp.wsj.com/articles/ai-runs-into-its-next-big-obstacle-insurance-e24f509a",
     "https://prtimes.jp/main/html/rd/p/000000065.000076752.html",
     "https://www.dreamnews.jp/press/0000365799",
@@ -199,15 +193,15 @@
     "https://news.web.nhk/newsweb/na/nd-20261208de88680",
     "https://news.yahoo.co.jp/articles/825593b96ce519e385c1a7ee54e6585f1826869a",
     "https://pando.life/article/4882075",
-    "https://corporate.yamap.co.jp/news/g5EuTPFV"
+    "https://corporate.yamap.co.jp/news/g5EuTPFV",
+    "https://newsdig.tbs.co.jp/articles/-/3144186",
+    "https://www.okinawatimes.co.jp/articles/-/1985379",
+    "https://www.yano.co.jp/press-release/show/press_id/4274",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120700004/",
+    "https://www.nikkei.com/article/DGXZQOUC106UW0Q6A211C2000000/",
+    "https://online.logi-biz.com/154114/"
   ],
   "titles": [
-    "車の事故防止へ、動く損保各社 酒気検出で始動ロック、装置販売",
-    "東京海上日動4本立て債：新本店の「木」が呼んだ2000億円 - https://c-eye.co.jp/",
-    "【独自】金融庁がソニーFGに立ち入り検査を検討、中核のソニー生命で相次ぐ金銭不祥事を受け（東洋経済オンライン）",
-    "保険代理店向けクラウドサービス hokan出納、不正アクセスのよるサイバー攻撃で保険代理店2社の情報流出を確認",
-    "三井住友海上とNEXYZ.が業務提携、地域企業の脱炭素および設備導入を支援 保険代理店ネットワークを通じ、省エネ設備導入支援サービス「ネクシーズZERO」を紹介",
-    "保険代理店の「面談後の記録づくり」をAIで支援。「KIKOREL」正式提供、録音から確認・承認まで",
     "AI業界の次なる壁は「保険」",
     "車、推し活、そして予約体験。キャンセル保険を旅行予約サイトに簡単に組み込める仕組み「Tag-in」が「2026年度グッドデザイン賞」を受賞",
     "保険市場におけるAIの規模は2035年までに910億6000万米ドルに達する",
@@ -401,6 +395,12 @@
     "富国生命 学資保険などの預かり金残高の漏えいも明らかに",
     "健康保険組合の予防医療にＡＩ活用、厚労省がシステム構築へ…健康巡る情報を学習させ取り組みを提案",
     "日本のインシュアテック市場の成長要因",
-    "アプリひとつで「安心・安全」が完結。YAMAPプレミアムに追加負担なしで遭難捜索費用を自動付帯"
+    "アプリひとつで「安心・安全」が完結。YAMAPプレミアムに追加負担なしで遭難捜索費用を自動付帯",
+    "会社員などの医療保険料 扶養家族の人数に応じて引き上げ可能とする制度を厚労省が検討 子どもは除外する方向 単身者は引き下げ可能に",
+    "<栃木県 宇都宮市>「保険見直し本舗 宇都宮FKDインターパーク店」が2026年12月11日 金曜日 オープン",
+    "生命保険の販売チャネルに関する調査を実施（2026年）",
+    "日本生命が挑む最難関「保険事務AI活用」、25工程を5つのAIエージェントで",
+    "タマホーム、保険金不正請求の特別調査委に会計士を追加 11月は受注減に",
+    "自動運転トラック開発のロボトラック、東京海上日動やNTTドコモ・ベンチャーズなどから22億円調達"
   ]
 }
